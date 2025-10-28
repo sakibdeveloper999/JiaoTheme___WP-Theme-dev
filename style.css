@@ -1,0 +1,244 @@
+/* Menu Area Styles */
+#site-navigation {
+    background: #222;
+    color: #fff;
+    padding: 0.5em 0;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+#site-navigation .menu-toggle {
+    background: #444;
+    color: #fff;
+    border: none;
+    padding: 0.75em 1.5em;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 4px;
+    margin: 0.5em auto;
+    display: none;
+}
+
+#site-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    background: transparent;
+}
+
+#site-navigation li {
+    position: relative;
+}
+
+#site-navigation a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5em 0.8em;
+    border-radius: 3px;
+    transition: background 0.2s, color 0.2s;
+}
+
+#site-navigation a:hover,
+#site-navigation a:focus {
+    background: #fff;
+    color: #222;
+}
+
+/* Dropdown menu */
+#site-navigation ul ul {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background: #222;
+    min-width: 180px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    flex-direction: column;
+    gap: 0;
+    z-index: 100;
+}
+
+#site-navigation li:hover>ul,
+#site-navigation li:focus-within>ul {
+    display: flex;
+}
+
+#site-navigation ul ul li a {
+    padding: 0.7em 1em;
+    color: #fff;
+    background: #222;
+    border-radius: 0;
+}
+
+#site-navigation ul ul li a:hover {
+    background: #444;
+    color: #fff;
+}
+
+/* Responsive Navigation */
+@media (max-width: 900px) {
+    #site-navigation ul {
+        gap: 1em;
+    }
+}
+
+@media (max-width: 700px) {
+    #site-navigation ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background: #222;
+        width: 100%;
+        display: none;
+    }
+
+    #site-navigation.toggled ul {
+        display: flex;
+    }
+
+    #site-navigation .menu-toggle {
+        display: block;
+    }
+
+    #site-navigation ul ul {
+        position: static;
+        box-shadow: none;
+        min-width: 0;
+    }
+}
+
+/* Dynamic Theme Enhancements */
+.site-header {
+    border-bottom: 2px solid #eee;
+    background: linear-gradient(90deg, #f5f5f5 80%, #e0e0e0 100%);
+}
+
+.site-title,
+.site-description {
+    color: #222;
+    margin: 0.2em 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.site-title {
+    font-size: 2.2em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.site-description {
+    font-size: 1.1em;
+    font-weight: 400;
+    color: #666;
+}
+
+.site-footer {
+    border-top: 2px solid #eee;
+    background: linear-gradient(90deg, #f5f5f5 80%, #e0e0e0 100%);
+    color: #444;
+    font-size: 1em;
+}
+
+.widget {
+    background: #fff;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    margin-bottom: 1.5em;
+    padding: 1em 1.2em;
+}
+
+.widget-title {
+    font-size: 1.1em;
+    color: #222;
+    margin-bottom: 0.7em;
+    border-left: 3px solid #222;
+    padding-left: 0.5em;
+}
+
+.site-main {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+    padding: 2em 2em 2em 2em;
+    margin: 2em auto;
+    max-width: 900px;
+}
+
+@media (max-width: 600px) {
+    .site-main {
+        padding: 1em 0.5em;
+    }
+}
+
+/*
+Theme Name: JiaoTheme
+Theme URI: https://sakibdeveloper.com/product/themes/jiaotheme/
+Author: Md. Sakib
+Author URI: https://sakibdeveloper.com
+Description: A modern, clean, and fully functional WordPress theme.
+Requires at least: 6.7
+Tested up to: 6.8
+Requires PHP: 7.2
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jiaotheme
+Tags: custom-background, custom-logo, custom-menu, featured-images, theme-options, translation-ready
+*/
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    color: #222;
+    margin: 0;
+    padding: 0;
+}
+
+.site-header,
+.site-footer {
+    background: #f5f5f5;
+    padding: 1.5em 0;
+    text-align: center;
+}
+
+.site-main {
+    max-width: 800px;
+    margin: 2em auto;
+    padding: 1em;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.widget-area {
+    background: #f9f9f9;
+    padding: 1em;
+    margin-top: 2em;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .site-main {
+        padding: 0.5em;
+    }
+
+    .menu-toggle {
+        display: block;
+        margin: 1em auto;
+    }
+
+    #site-navigation ul {
+        display: none;
+    }
+
+    #site-navigation.toggled ul {
+        display: block;
+    }
+}
